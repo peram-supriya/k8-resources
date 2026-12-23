@@ -1,0 +1,15 @@
+apiVerson: v1
+kind: Pod
+metadata:
+  name: multicontainer
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    ports:
+    - containerPort: 80
+  - name: almalinux
+    image: almalinux
+    ports:
+    - containerPort: 6379
+ 
