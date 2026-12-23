@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Sevrvice
+metadata:
+  name: nginx
+spec:
+  selector:
+    # lables are used as selector
+    Project: roboshop
+    environment: dev
+    component: frontend
+  ports:
+  - protocol: TCP
+    port: 80 #service port
+    targetPort: 80 #cotainerPort 
