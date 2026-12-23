@@ -1,7 +1,7 @@
 apiVerson: v1
 kind: Pod
 metadata:
-  name: multicontainer
+  name: multi-container
 spec:
   containers:
   - name: nginx
