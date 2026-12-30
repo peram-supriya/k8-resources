@@ -7,8 +7,7 @@ metadata:
     tier: frontend
     purpose: demo
     component: frentend
-  annotations:
-    kubernetes.io/change-cause: "Initial deployment"
+  
 
 spec:
   replicas: 1
@@ -29,4 +28,4 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx
+        image: nginx:stable-trixie-perl
