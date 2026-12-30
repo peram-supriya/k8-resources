@@ -9,7 +9,7 @@ metadata:
     component: frentend
 
 spec:
-  replicas: 3
+  replicas: 1
   selector:
     matchLabels:
       project: roboshop
@@ -27,4 +27,4 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx
+        image: nginx:stable-trixie-perl
