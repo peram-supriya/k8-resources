@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: nginx
+  labels:
+    project: roboshop
+    tier: frontend
+    purpose: demo
+    component: frentend
+
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      project: roboshop
+      tier: frontend
+      purpose: demo
+      component: frentend
+  #This is pod definition, pod is subset of replicaset 
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        tier: frontend
+        purpose: demo
+        component: frentend
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
